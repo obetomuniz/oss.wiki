@@ -18,6 +18,4 @@ This project was created to help OSS creators kickstart the management part of a
 
 ## Tooling & Dependencies
 
-- Notion
 - GitHub
-- GitLab
