@@ -1,21 +1,21 @@
-*Write here the specifications of this project. Try to answer why you are creating this project, who will be benefited, how will you build it, tooling, dependencies, etc.*
+*Write here the specifications of this project. Try to answer why you are creating this project, who will be benefited, how you will build it, tooling, dependencies, etc.*
 
-## Why?
+## Why create this project?
 
-This project was created to help OSS creators kickstart the management part of an OSS project.
+This project aims to help OSS creators quickly kickstart an OSS project.
 
-## Pillars
+## This project should be…
 
-- Make it simple to use
-- Make it easy to read and understand
-- Make it easy to share
+- Simple to use
+- Easy to read, understand, share, and manage
 
-## Audience
+## What's the project audience?
 
 - Open Source Creators
 - Technologists
 - Software Engineers
 
-## Tooling & Dependencies
+## Tools and dependencies to keep in mind:
 
+- Notion
 - GitHub
