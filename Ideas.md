@@ -1,0 +1,1 @@
+_Add here brainstorm ideas, links that inspired you, articles related and everything related to this project_
