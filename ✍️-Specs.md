@@ -2,7 +2,7 @@
 
 ## Why create this project?
 
-This project aims to help OSS creators quickly kickstart an OSS project.
+This project aims to help OSS creators quickly kickstart OSS projects.
 
 ## This project should be…
 
